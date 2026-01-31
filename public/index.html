@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WE-X-DARK | Visual Excellence</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Audiowide&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="sticky-wrapper">
+        <header>
+            <a href="index.html" class="brand-logo">WE-X-DARK</a>
+            <nav>
+                <a href="index.html" class="active">Gallery</a>
+                <a href="admin.html">Studio</a>
+            </nav>
+        </header>
+    </div>
+
+    <section class="hero">
+        <h2>Curated Visuals</h2>
+        <p>A collection of moments, captured and categorized.</p>
+    </section>
+
+    <div class="main-wrapper">
+        <!-- Main Gallery Content -->
+        <main class="gallery-section">
+            <div id="gallery" class="gallery-grid">
+                <div class="loading">Initializing Gallery...</div>
+            </div>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar-section">
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">Contact</h3>
+                <p class="sidebar-ad-text">For Advertising:</p>
+                <a href="mailto:wexinternational@gmail.com" class="sidebar-ad-link">wexinternational@gmail.com</a>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">Explore Categories</h3>
+                <ul id="category-list" class="category-list">
+                    <!-- Categories will be loaded here -->
+                    <li class="category-item">Loading...</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <div id="lightbox" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="zoom-controls">
+            <button id="zoom-in" class="zoom-btn" title="Zoom In">+</button>
+            <button id="zoom-out" class="zoom-btn" title="Zoom Out">-</button>
+        </div>
+        <button class="nav-btn prev-btn" id="prev-btn">&#10094;</button>
+        <div class="lightbox-img-wrapper">
+            <img class="modal-content" id="lightbox-img">
+        </div>
+        <button class="nav-btn next-btn" id="next-btn">&#10095;</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
